@@ -3,7 +3,7 @@ Pedro Paulino Pinto
 Victoria Benfica
 
 Instalação
-pip install -r criptography
+pip install -r requirements.txt
 
 comando para gerar chaves:
 "python main.py gerar-chaves"
